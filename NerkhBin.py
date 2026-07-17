@@ -12,8 +12,7 @@ from threading import Thread
 from flask import Flask
 
 # ==================== تنظیمات اولیه ====================
-TOKEN = "توکن_ربات_خود_را_اینجا_قرار_دهید"  # ← این را عوض کن
-
+TOKEN = "8783297624:AAEd5gHv42X7dAyUN99A1gkSiD3kJ39wNhE"
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 scheduler = AsyncIOScheduler()
